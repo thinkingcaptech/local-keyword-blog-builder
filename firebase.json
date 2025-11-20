@@ -1,0 +1,33 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/api/generateLocalPosts",
+        "function": "generateLocalPosts"
+      },
+      {
+        "source": "/api/saveProject",
+        "function": "saveProject"
+      },
+      {
+        "source": "/api/getProjects",
+        "function": "getProjects"
+      }
+    ]
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

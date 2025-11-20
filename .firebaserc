@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "local-keyword-blog-builder",
+    "local-keyword-blog-builder": "local-keyword-blog-builder"
+  },
+  "targets": {},
+  "etags": {}
+}

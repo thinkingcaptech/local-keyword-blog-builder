@@ -1,0 +1,13 @@
+{
+  "name": "local-blog-builder-functions",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "firebase-functions": "^4.9.0",
+    "firebase-admin": "^11.11.0",
+    "@google/generative-ai": "^0.21.0"
+  },
+  "type": "module"
+}
